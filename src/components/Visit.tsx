@@ -44,8 +44,8 @@ export function Visit() {
                 <dd>Open daily, 10 AM to 5 PM. Reservations recommended.</dd>
               </div>
               <div>
-                <dt className="eyebrow eyebrow--muted">Winemakers</dt>
-                <dd>Nate Weis, Megan Twitchell</dd>
+                <dt className="eyebrow eyebrow--muted">Winemaker</dt>
+                <dd>Megan Twitchell</dd>
               </div>
             </dl>
             <div className="visit__facts-ctas">

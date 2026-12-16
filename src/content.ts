@@ -143,8 +143,8 @@ export const timeline: TimelineEntry[] = [
   {
     year: '2025',
     title: '125 years',
-    text: 'A year of celebration, limited releases, and the donation of the Beaulieu Vineyard Collection to the UC Davis Library. Nate Weis joins as General Manager and Senior Winemaker.',
-    image: '/img/nate-weis-1.jpg',
+    text: 'A year of celebration, limited releases, and the donation of the Beaulieu Vineyard Collection to the UC Davis Library.',
+    image: '/img/vineyard-fall-drone.jpg',
   },
   {
     year: '2026',
@@ -278,7 +278,7 @@ export const experiences: Experience[] = [
     priceValue: 60000,
     duration: 'Full day, up to 6',
     minutes: 480,
-    text: 'Private EV transportation, a tour with Nate Weis, a five-course lunch, a private barrel tasting, custom bottling, and twelve signed bottles of Private Reserve.',
+    text: 'Private EV transportation, a guided estate tour, a five-course lunch, a private barrel tasting, custom bottling, and twelve signed bottles of Private Reserve.',
   },
 ]
 
