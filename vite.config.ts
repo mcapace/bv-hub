@@ -35,6 +35,7 @@ export default defineConfig(({ mode }) => {
         input: { main: 'index.html', 'quel-beau-lieu': 'quel-beau-lieu.html' },
         output: {
           manualChunks(id: string) {
+            if (/node_modules\/(react|react-dom|scheduler)\//.test(id)) return 'react'
             if (id.includes('node_modules/three') || id.includes('@react-three')) return 'three'
             if (id.includes('framer-motion') || id.includes('node_modules/lenis')) return 'motion'
             return undefined
