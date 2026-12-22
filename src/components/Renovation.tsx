@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { renovation, links } from '../content'
 import { Reveal } from './Reveal'
 import { item } from '../lib/motion'
-import { Arrow } from './Hero'
+import { Arrow } from './Arrow'
 import './renovation.css'
 
 export function Renovation() {

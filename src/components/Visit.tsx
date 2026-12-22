@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { experiences, links, type Experience } from '../content'
 import { Reveal } from './Reveal'
 import { ease } from '../lib/motion'
-import { Arrow } from './Hero'
+import { Arrow } from './Arrow'
 import './visit.css'
 
 export function Visit() {

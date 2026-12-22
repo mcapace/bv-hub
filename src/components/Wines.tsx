@@ -7,7 +7,7 @@ import { trackEvent } from '../lib/analytics'
 const BottleScene = lazy(() => import('./BottleScene').then((m) => ({ default: m.BottleScene })))
 import { BottleRow } from './BottleRow'
 import { Reveal } from './Reveal'
-import { Arrow } from './Hero'
+import { Arrow } from './Arrow'
 import './wines.css'
 
 export function Wines() {

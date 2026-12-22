@@ -1,5 +1,5 @@
 import { quelBeauLieu as article } from '../articles/quelBeauLieu'
-import { Arrow } from './Hero'
+import { Arrow } from './Arrow'
 import { Reveal } from './Reveal'
 import './article.css'
 

@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import { Reveal } from './Reveal'
 import { links } from '../content'
-import { Arrow } from './Hero'
+import { Arrow } from './Arrow'
 import './story.css'
 
 function Parallax({ src, alt, from = 40, to = -40, className = '' }: { src: string; alt: string; from?: number; to?: number; className?: string }) {

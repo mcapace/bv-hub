@@ -2,6 +2,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { Suspense, lazy, useRef } from 'react'
 const DustScene = lazy(() => import('./DustScene').then((m) => ({ default: m.DustScene })))
 import { links } from '../content'
+import { Arrow } from './Arrow'
 import { canUse3D } from '../lib/device'
 import './hero.css'
 
@@ -91,13 +92,5 @@ export function Hero() {
         <span className="hero__scroll-line" />
       </div>
     </section>
-  )
-}
-
-export function Arrow() {
-  return (
-    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M2 8h11M9 3.5 13.5 8 9 12.5" />
-    </svg>
   )
 }
