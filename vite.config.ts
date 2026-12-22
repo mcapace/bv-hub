@@ -6,7 +6,9 @@ function siteMeta(site: string): Plugin {
   const origin = site.replace(/\/$/, '')
   return {
     name: 'site-meta',
-    transformIndexHtml() {
+    transformIndexHtml(_html, ctx) {
+      // Article pages carry their own canonical and share tags.
+      if (!ctx.path.endsWith('/index.html')) return []
       const image = `${origin}/og-image.jpg`
       const tags: HtmlTagDescriptor[] = [
         { tag: 'meta', attrs: { property: 'og:image', content: image }, injectTo: 'head' },
@@ -30,6 +32,7 @@ export default defineConfig(({ mode }) => {
     build: {
       chunkSizeWarningLimit: 1200,
       rollupOptions: {
+        input: { main: 'index.html', 'quel-beau-lieu': 'quel-beau-lieu.html' },
         output: {
           manualChunks(id: string) {
             if (id.includes('node_modules/three') || id.includes('@react-three')) return 'three'

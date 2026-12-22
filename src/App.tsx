@@ -4,6 +4,7 @@ import { initClickTracking, initScrollDepth } from './lib/analytics'
 import { Nav } from './components/Nav'
 import { Hero } from './components/Hero'
 import { Chapters } from './components/Chapters'
+import { Feature } from './components/Feature'
 import { Story } from './components/Story'
 import { Timeline } from './components/Timeline'
 import { Maestro } from './components/Maestro'
@@ -25,6 +26,7 @@ export default function App() {
       <main>
         <Hero />
         <Chapters />
+        <Feature />
         <Story />
         <Timeline />
         <Maestro />

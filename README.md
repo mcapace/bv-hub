@@ -51,6 +51,11 @@ Set `VITE_SITE_URL` (for example `https://bv.winespectator.com`, no trailing sla
 - `src/hooks/useActiveChapter.ts`: drives the nav highlight from `data-chapter` attributes on each section
 - `public/img`, `public/bottles`: optimized imagery pulled from the Treasury Widen links and Dropbox folder
 
+## Articles
+
+`quel-beau-lieu.html` is a second Vite entry served at `/quel-beau-lieu`, with its own share tags. Copy lives in
+`src/articles/quelBeauLieu.tsx`; `src/components/Feature.tsx` is the hub module that links to it.
+
 ## Chapter rollout
 
 Chapter status is set in `src/content.ts` (`live`, `next`, `upcoming`). To open a chapter, flip its status, add its section component to `App.tsx` with `id="chapter-N"` and `data-chapter="N"`, and point the chapter card anchor at it.
